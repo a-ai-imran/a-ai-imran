@@ -4,17 +4,17 @@
 
 Turning curiosity into code. I enjoy building practical, data-driven software with clean interfaces, reliable workflows, and thoughtful user experiences. My academic projects span client management, inventory management, and computational biology.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran8380/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/imran8380?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran8380/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/a-ai-imran?tab=repositories)
 
 ## Featured Projects
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
-| [**ClientHub Offline v1.1**](https://github.com/imran8380/ClientHub-Offline) | Booking and client management with separate Authority and Client views, calendar availability, verified payment claims, PDF invoices, and database backup. | Java 21, Swing, FlatLaf, SQLite, Maven |
-| [**PharmaGuard**](https://github.com/imran8380/PharmaGuard) | Pharmacy inventory management with first-expired-first-out (FEFO) dispensing, expiry monitoring, and sales reports. | Java, Swing, MySQL, JDBC, Maven |
-| [**DNA/RNA Sequence Analyzer**](https://github.com/imran8380/Software-Development-Project-SDP) | Console-based sequence analysis with DNA/RNA detection, GC content, FASTA input, and open reading frame (ORF) detection. | C++, OOP |
+| [**ClientHub Offline v1.1**](https://github.com/a-ai-imran/ClientHub-Offline) | Booking and client management with separate Authority and Client views, calendar availability, verified payment claims, PDF invoices, and database backup. | Java 21, Swing, FlatLaf, SQLite, Maven |
+| [**PharmaGuard**](https://github.com/a-ai-imran/PharmaGuard) | Pharmacy inventory management with first-expired-first-out (FEFO) dispensing, expiry monitoring, and sales reports. | Java, Swing, MySQL, JDBC, Maven |
+| [**DNA/RNA Sequence Analyzer**](https://github.com/a-ai-imran/Software-Development-Project-SDP) | Console-based sequence analysis with DNA/RNA detection, GC content, FASTA input, and open reading frame (ORF) detection. | C++, OOP |
 
-[View all repositories](https://github.com/imran8380?tab=repositories)
+[View all repositories](https://github.com/a-ai-imran?tab=repositories)
 
 ## Technical Toolbox
 
@@ -48,5 +48,4 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 
 I'm open to learning, collaborating on meaningful projects, and growing as a software developer.
 
-[LinkedIn](https://www.linkedin.com/in/imran8380/) · [GitHub](https://github.com/imran8380) · [Portfolio repository](https://github.com/imran8380/Imran.Portfolio)
-
+[LinkedIn](https://www.linkedin.com/in/imran8380/) · [GitHub](https://github.com/a-ai-imran) · [Portfolio repository](https://github.com/a-ai-imran/Imran.Portfolio)
