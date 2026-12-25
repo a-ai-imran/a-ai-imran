@@ -30,16 +30,12 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-1D1D1D?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![CLion](https://img.shields.io/badge/CLion-167A62?style=flat-square&logo=clion&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-4B9E45?style=flat-square&logo=pycharm&logoColor=white)
 
-## Academic Focus
+## Relevant Coursework
 
-Selected CSE coursework and project areas:
-
-- Structured Programming (C) and Object-Oriented Programming
-- Data Structures and Algorithms
-- Advanced Programming (Java)
-- Database Management Systems and SQL
-- Operating Systems
-- Software Development Projects
+- **Programming & Algorithms:** Structured Programming, Object-Oriented Programming, Advanced Programming, Algorithms
+- **Software & Databases:** System Analysis and Design, Software Development Project II, Database Management Systems
+- **Computer Systems:** Operating Systems, Computer Networks, Computer Architecture, Digital Logic Design
+- **Professional Skills:** Technical Writing and Presentation
 
 ## Let's Connect
 
