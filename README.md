@@ -32,9 +32,10 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 
 ## Relevant Coursework
 
-- **Programming & Algorithms:** Structured Programming, Object-Oriented Programming, Advanced Programming, Algorithms
-- **Software & Databases:** System Analysis and Design, Software Development Project II, Database Management Systems
+- **Programming & Algorithms:** Structured Programming, Object-Oriented Programming, Advanced Programming, Data Structures, Algorithms
+- **Software & Databases:** System Analysis and Design, Software Development I & II, Database Management Systems
 - **Computer Systems:** Operating Systems, Computer Networks, Computer Architecture, Digital Logic Design
+- **Mathematical Foundations:** Discrete Mathematics, Linear Algebra, Complex Variable and Statistics
 - **Professional Skills:** Technical Writing and Presentation
 
 ## Let's Connect
