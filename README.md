@@ -18,9 +18,17 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 
 ## Technical Toolbox
 
+**Languages**
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logoColor=white)
 
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-1D1D1D?style=flat-square&logo=intellijidea&logoColor=white)
+**Databases**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-1D1D1D?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![CLion](https://img.shields.io/badge/CLion-167A62?style=flat-square&logo=clion&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-4B9E45?style=flat-square&logo=pycharm&logoColor=white)
 
 ## Currently Exploring
 
@@ -34,3 +42,4 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 I'm open to learning, collaborating on meaningful projects, and growing as a software developer.
 
 [LinkedIn](https://www.linkedin.com/in/imran8380/) · [GitHub](https://github.com/imran8380) · [Portfolio repository](https://github.com/imran8380/Imran.Portfolio)
+
