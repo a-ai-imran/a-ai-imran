@@ -1,6 +1,6 @@
 # Abdullah Al Imran
 
-**CSE Undergraduate · Software Development · Desktop Applications**
+**CSE Undergraduate · Aspiring Full-Stack Developer · Software Development**
 
 Turning curiosity into code. I enjoy building practical, data-driven software with clean interfaces, reliable workflows, and thoughtful user experiences. My academic projects span client management, inventory management, and computational biology.
 
@@ -37,6 +37,12 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 - **Computer Systems:** Operating Systems, Computer Networks, Computer Architecture, Digital Logic Design
 - **Mathematical Foundations:** Discrete Mathematics, Linear Algebra, Complex Variable and Statistics
 - **Professional Skills:** Technical Writing and Presentation
+
+## Competitive Programming & Hackathons
+
+- ICPC 2025 — Participant
+- BUBT Intra-University Programming Contest — Participant
+- Hackathon participation
 
 ## Let's Connect
 
