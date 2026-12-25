@@ -4,7 +4,7 @@
 
 Turning curiosity into code. I enjoy building practical, data-driven software with clean interfaces, reliable workflows, and thoughtful user experiences. My academic projects span client management, inventory management, and computational biology.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran8380/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/a-ai-imran?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-ai-imran/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/a-ai-imran?tab=repositories)
 
 ## Featured Projects
 
@@ -48,4 +48,4 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 
 I'm open to learning, collaborating on meaningful projects, and growing as a software developer.
 
-[LinkedIn](https://www.linkedin.com/in/imran8380/) · [GitHub](https://github.com/a-ai-imran) · [Portfolio repository](https://github.com/a-ai-imran/Imran.Portfolio)
+[LinkedIn](https://www.linkedin.com/in/a-ai-imran/) · [GitHub](https://github.com/a-ai-imran) · [Portfolio repository](https://github.com/a-ai-imran/Imran.Portfolio)
