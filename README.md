@@ -1,144 +1,36 @@
-# Imran - Software Developer
+# Abdullah Al Imran
 
-**Software Developer | Bioinformatics Applications | Algorithm Implementation**
+**CSE Undergraduate · Software Development · Desktop Applications**
 
-I am a software developer with expertise in C, C++, and Java, focused on building computational tools for scientific applications. My current project involves developing a DNA/RNA Sequence Analyzer that processes genetic data using optimized algorithms and efficient data structures.
+Turning curiosity into code. I enjoy building practical, data-driven software with clean interfaces, reliable workflows, and thoughtful user experiences. My academic projects span client management, inventory management, and computational biology.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran8380/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/imran8380?tab=repositories)
 
-## Technical Proficiencies
+## Featured Projects
 
-### Programming Languages
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [**ClientHub Offline v1.1**](https://github.com/imran8380/ClientHub-Offline) | Booking and client management with separate Authority and Client views, calendar availability, verified payment claims, PDF invoices, and database backup. | Java 21, Swing, FlatLaf, SQLite, Maven |
+| [**PharmaGuard**](https://github.com/imran8380/PharmaGuard) | Pharmacy inventory management with first-expired-first-out (FEFO) dispensing, expiry monitoring, and sales reports. | Java, Swing, MySQL, JDBC, Maven |
+| [**DNA/RNA Sequence Analyzer**](https://github.com/imran8380/Software-Development-Project-SDP) | Console-based sequence analysis with DNA/RNA detection, GC content, FASTA input, and open reading frame (ORF) detection. | C++, OOP |
 
-### Development Environment
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
-[![Code::Blocks](https://img.shields.io/badge/Code::Blocks-FF6B6B?style=flat-square&logo=c&logoColor=white)](http://www.codeblocks.org/)
+[View all repositories](https://github.com/imran8380?tab=repositories)
 
-### Technical Competencies
-- Object-Oriented Design and Implementation
-- Data Structures and Algorithm Development
-- Bioinformatics Computational Methods
-- Software Development Lifecycle Management
-- Code Optimization and Performance Tuning
+## Technical Toolbox
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logoColor=white)
 
-## Project Portfolio
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-1D1D1D?style=flat-square&logo=intellijidea&logoColor=white)
 
-### DNA/RNA Sequence Analyzer
-A computational biology tool for genetic sequence analysis with multiple processing capabilities.
+## Currently Exploring
 
-**Functional Specifications:**
-- Nucleotide frequency and composition analysis
-- DNA sequence reverse complement generation
-- GC-content calculation for thermodynamic stability assessment
-- DNA-to-RNA transcription simulation
-- Pattern matching with adjustable mismatch parameters
-- Codon usage frequency analysis
+- Object-oriented programming and data structures & algorithms
+- Database design, validation and application security
+- Clean desktop UI design and cross-platform software
+- Web architecture for future online applications
 
-**Technical Architecture:**
-- **Primary Language**: C++ with Standard Template Library components
-- **Algorithm Implementation**: Custom sequence processing, pattern recognition, statistical computation
-- **Data Management**: Hash-based frequency analysis, vector-based sequence storage
-- **Interface**: FASTA file format compatibility, structured output generation
+## Let's Connect
 
-**Target Applications:**
-- Academic resource for molecular biology education
-- Preliminary analysis tool for genetic research
-- Modular component for bioinformatics workflows
+I'm open to learning, collaborating on meaningful projects, and growing as a software developer.
 
-**Repository:** [github.com/imran8380/dna-sequence-analyzer](https://github.com/imran8380/dna-sequence-analyzer)
-
----
-
-## Development Metrics
-
-<p align="center">
-  <a href="https://github.com/imran8380">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=imran8380&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&hide_title=false&show_icons=true" alt="GitHub Development Statistics" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imran8380&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Primary Development Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/imran8380">
-    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=imran8380&theme=radical&hide_border=true&background=0D1117" alt="GitHub Contribution Consistency" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/imran8380">
-    <img src="https://github.com/imran8380/imran8380/blob/output/github-contribution-grid-snake.svg" alt="Development Activity Visualization" />
-  </a>
-</p>
-
----
-
-## Technical Methodology
-
-### Computational Approach
-- Sequence alignment and comparative analysis techniques
-- Approximate pattern matching with error margin considerations
-- Statistical evaluation of biological datasets
-- Memory-optimized processing for large-scale sequence data
-
-### Development Standards
-- Modular, maintainable software architecture
-- Comprehensive input validation and exception management
-- Performance-focused implementation for computational tasks
-- Thorough documentation with application examples
-
-### Project Execution Framework
-**DNA/RNA Sequence Analyzer represents:**
-1. **Domain-Specific Knowledge**: Application of biological sequence analysis principles
-2. **Algorithmic Strategy**: Selection and implementation of appropriate computational methods
-3. **Performance Engineering**: Optimization techniques for data-intensive processing
-4. **Practical Implementation**: Development of tools with tangible educational and research value
-
----
-
-## Professional Network
-
-I am available for consultation regarding computational biology initiatives, software development projects, and technical collaborations.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/imran8380/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Professional Profile"/>
-  </a>
-  <a href="mailto:imran.stu.8380@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Professional Email Contact"/>
-  </a>
-  <a href="https://github.com/imran8380">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Development Portfolio"/>
-  </a>
-</p>
-
----
-
-## Development Roadmap
-
-### Project Advancement
-- Enhancement of DNA/RNA Sequence Analyzer with expanded bioinformatics functionality
-- Implementation of data visualization modules for analytical results
-- Integration of machine learning techniques for pattern recognition in genetic sequences
-
-### Professional Development Objectives
-- Advanced bioinformatics algorithm methodologies
-- Industry-standard practices for scientific software development
-- Performance optimization strategies for computational applications
-- Interdisciplinary collaboration frameworks in bioinformatics
-
----
-
-<p align="center">
-  Developing computational solutions for biological analysis through structured, efficient implementation.
-</p>
-
-<p align="center">
-   <img src="https://komarev.com/ghpvc/?username=imran8380&color=blue&style=flat-square" alt="Professional Profile Analytics" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/imran8380/) · [GitHub](https://github.com/imran8380) · [Portfolio repository](https://github.com/imran8380/Imran.Portfolio)
