@@ -13,6 +13,7 @@ Turning curiosity into code. I enjoy building practical, data-driven software wi
 | [**ClientHub Offline v1.1**](https://github.com/a-ai-imran/ClientHub-Offline) | Booking and client management with separate Authority and Client views, calendar availability, verified payment claims, PDF invoices, and database backup. | Java 21, Swing, FlatLaf, SQLite, Maven |
 | [**PharmaGuard**](https://github.com/a-ai-imran/PharmaGuard) | Pharmacy inventory management with first-expired-first-out (FEFO) dispensing, expiry monitoring, and sales reports. | Java, Swing, MySQL, JDBC, Maven |
 | [**DNA/RNA Sequence Analyzer**](https://github.com/a-ai-imran/Software-Development-Project-SDP) | Console-based sequence analysis with DNA/RNA detection, GC content, FASTA input, and open reading frame (ORF) detection. | C++, OOP |
+| [**BioSeqAnalyzer V2**](https://github.com/a-ai-imran/BioSeqAnalyzer-V2) | Offline desktop DNA/RNA analysis, global sequence matching, six-frame ORF detection, role-based workspaces, saved history and report export. | Python, CustomTkinter, SQLite, ReportLab |
 
 [View all repositories](https://github.com/a-ai-imran?tab=repositories)
 
